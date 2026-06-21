@@ -1,0 +1,6 @@
+{
+  "name": "Free AI Image Enhancer",
+  "description": "Unlock high-definition clarity entirely in your browser. Upscale image and video resolutions up to 4x, sharpen intricate details, balance lights, and compose animated AI textures from text prompts right in your local sandbox.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
